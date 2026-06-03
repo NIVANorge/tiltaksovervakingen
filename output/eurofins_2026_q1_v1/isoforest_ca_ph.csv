@@ -1,0 +1,10 @@
+vannmiljo_code,sample_date,lab,period,depth1,depth2,CA_mg/l,PH_<ubenevnt>,pred
+021-28450,2026-01-07,Eurofins,new,0.0,0.0,7.0,6.7,outlier
+021-28450,2026-01-13,Eurofins,new,0.0,0.0,6.2,6.9,outlier
+022-32018,2026-01-07,Eurofins,new,0.0,0.0,5.6,7.0,outlier
+022-32020,2026-01-07,Eurofins,new,0.0,0.0,5.8,6.9,outlier
+022-45769,2026-01-05,Eurofins,new,0.0,0.0,6.7,6.4,outlier
+025-58892,2026-01-05,Eurofins,new,0.0,0.0,6.1,7.2,outlier
+030-58768,2026-01-26,Eurofins,new,0.0,0.0,7.4,7.4,outlier
+063-58805,2026-01-12,Eurofins,new,0.0,0.0,9.0,7.2,outlier
+079-58878,2026-01-26,Eurofins,new,0.0,0.0,7.5,6.4,outlier
