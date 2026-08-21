@@ -1,0 +1,49 @@
+sample_date,vannmiljo_code,lab,period,depth1,depth2,par,value,outlier
+2026-05-05,020-40521,Eurofins,new,0.0,0.0,K_mg/l,0.39,1
+2026-05-15,021-28450,Eurofins,new,0.0,0.0,P-TOT_µg/l P,30.0,1
+2026-06-01,021-79147,Eurofins,new,0.0,0.0,K_mg/l,0.23,1
+2026-05-11,022-32019,Eurofins,new,0.0,0.0,CA_mg/l,7.4,1
+2026-05-11,022-32019,Eurofins,new,0.0,0.0,KOND_mS/m,12.3,1
+2026-04-07,022-54615,Eurofins,new,0.0,0.0,KOND_mS/m,4.18,1
+2026-04-27,022-58899,Eurofins,new,0.0,0.0,KOND_mS/m,0.1,1
+2026-04-27,022-58901,Eurofins,new,0.0,0.0,KOND_mS/m,0.1,1
+2026-05-04,022-90731,Eurofins,new,0.0,0.0,CA_mg/l,5.5,1
+2026-05-05,023-58885,Eurofins,new,0.0,0.0,P-TOT_µg/l P,34.0,1
+2026-05-05,023-58886,Eurofins,new,0.0,0.0,P-TOT_µg/l P,40.0,1
+2026-05-05,023-58888,Eurofins,new,0.0,0.0,CA_mg/l,2.3,1
+2026-06-01,024-58896,Eurofins,new,0.0,0.0,CA_mg/l,2.1,1
+2026-04-07,025-81555,Eurofins,new,0.0,0.0,P-TOT_µg/l P,30.0,1
+2026-05-04,027-58828,Eurofins,new,0.0,0.0,P-TOT_µg/l P,2.1,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,ALK_mmol/l,0.16,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,ANC_µekv/l,200.0,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,CA_mg/l,5.8,1
+2026-04-13,032-58839,Eurofins,new,0.0,0.0,CA_mg/l,5.1,1
+2026-04-20,032-58839,Eurofins,new,0.0,0.0,CA_mg/l,2.6,1
+2026-04-27,032-58839,Eurofins,new,0.0,0.0,CA_mg/l,1.7,1
+2026-05-04,032-58839,Eurofins,new,0.0,0.0,CA_mg/l,1.8,1
+2026-05-18,032-58839,Eurofins,new,0.0,0.0,CA_mg/l,1.9,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,CL_mg/l,16.0,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,KOND_mS/m,9.64,1
+2026-04-13,032-58839,Eurofins,new,0.0,0.0,KOND_mS/m,7.98,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,K_mg/l,1.4,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,MG_mg/l,0.96,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,N-NO3_µg/l N,1300.0,1
+2026-04-27,032-58839,Eurofins,new,0.0,0.0,N-NO3_µg/l N,370.0,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,N-TOT_µg/l N,1500.0,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,NA_mg/l,9.8,1
+2026-04-07,032-58839,Eurofins,new,0.0,0.0,SO4_mg/l,4.1,1
+2026-05-04,036-58754,Eurofins,new,0.0,0.0,ANC_µekv/l,-300.0,1
+2026-04-06,036-58863,Eurofins,new,0.0,0.0,ANC_µekv/l,88.0,1
+2026-04-06,036-58863,Eurofins,new,0.0,0.0,CA_mg/l,1.7,1
+2026-04-06,036-58863,Eurofins,new,0.0,0.0,P-TOT_µg/l P,2.1,1
+2026-05-04,036-58863,Eurofins,new,0.0,0.0,P-TOT_µg/l P,2.3,1
+2026-04-07,038-44506,Eurofins,new,0.0,0.0,PH_<ubenevnt>,7.0,1
+2026-04-27,038-47856,Eurofins,new,0.0,0.0,P-TOT_µg/l P,2.6,1
+2026-05-18,061-58801,Eurofins,new,0.0,0.0,CA_mg/l,8.3,1
+2026-06-08,061-58801,Eurofins,new,0.0,0.0,CA_mg/l,16.0,1
+2026-04-28,061-58801,Eurofins,new,0.0,0.0,KOND_mS/m,5.79,1
+2026-05-18,061-58801,Eurofins,new,0.0,0.0,KOND_mS/m,7.17,1
+2026-06-08,061-58801,Eurofins,new,0.0,0.0,KOND_mS/m,15.4,1
+2026-04-14,063-58804,Eurofins,new,0.0,0.0,LAL_µg/l Al,57.0,1
+2026-05-04,067-82877,Eurofins,new,0.0,0.0,ANC_µekv/l,-110.0,1
+2026-05-04,067-82877,Eurofins,new,0.0,0.0,P-TOT_µg/l P,2.5,1

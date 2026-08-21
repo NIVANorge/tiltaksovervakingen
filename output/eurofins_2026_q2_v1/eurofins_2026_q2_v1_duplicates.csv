@@ -1,0 +1,159 @@
+vannmiljo_code,sample_date,lab,depth1,depth2,par_unit,flag,value,period
+018-32155,2026-05-16,Eurofins,0.0,0.0,ALK_mmol/l,<,0.03,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,ALK_mmol/l,<,0.03,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,ANC_µekv/l,,42.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,ANC_µekv/l,,42.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,CA_mg/l,,0.82,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,CA_mg/l,,0.88,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,CL_mg/l,,2.3,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,CL_mg/l,,2.5,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,ILAL_µg/l Al,,35.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,ILAL_µg/l Al,,37.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,KOND_mS/m,,1.58,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,KOND_mS/m,,1.65,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,K_mg/l,,0.22,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,K_mg/l,,0.23,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,LAL_µg/l Al,,16.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,LAL_µg/l Al,,22.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,MG_mg/l,,0.29,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,MG_mg/l,,0.3,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,N-NO3_µg/l N,,95.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,N-NO3_µg/l N,,110.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,N-TOT_µg/l N,,230.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,N-TOT_µg/l N,,230.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,NA_mg/l,,1.5,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,NA_mg/l,,1.6,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,P-TOT_µg/l P,<,2.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,P-TOT_µg/l P,,3.3,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.2,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,RAL_µg/l Al,,51.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,RAL_µg/l Al,,59.0,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,SIO2_µg/l Si,,1122.1038615179762,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,SIO2_µg/l Si,,1215.612516644474,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,SO4_mg/l,,1.08,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,SO4_mg/l,,1.16,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,TEMP_°C,,16.1,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,TEMP_°C,,9.5,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,TOC_mg/l C,,4.6,new
+018-32155,2026-05-16,Eurofins,0.0,0.0,TOC_mg/l C,,4.5,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,CA_mg/l,,3.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,CA_mg/l,,2.3,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,CA_mg/l,,2.2,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,CA_mg/l,,1.6,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,ILAL_µg/l Al,,30.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,ILAL_µg/l Al,,29.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,ILAL_µg/l Al,,22.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,ILAL_µg/l Al,,33.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,KOND_mS/m,,2.91,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,KOND_mS/m,,2.63,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,KOND_mS/m,,2.44,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,KOND_mS/m,,2.36,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,LAL_µg/l Al,,6.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,LAL_µg/l Al,,5.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,LAL_µg/l Al,,3.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,LAL_µg/l Al,,7.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.7,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.4,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.4,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.1,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,RAL_µg/l Al,,36.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,RAL_µg/l Al,,34.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,RAL_µg/l Al,,25.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,RAL_µg/l Al,,40.0,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,TEMP_°C,,8.3,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,TEMP_°C,,6.3,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,TEMP_°C,,15.9,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,TEMP_°C,,6.1,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,TOC_mg/l C,,6.9,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,TOC_mg/l C,,6.9,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,TOC_mg/l C,,7.1,new
+020-32138,2026-06-16,Eurofins,0.0,0.0,TOC_mg/l C,,7.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,CA_mg/l,,1.7,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,CA_mg/l,,1.7,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,ILAL_µg/l Al,,35.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,ILAL_µg/l Al,,36.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,KOND_mS/m,,1.8,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,KOND_mS/m,,1.87,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,LAL_µg/l Al,,11.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,LAL_µg/l Al,,11.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.6,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.5,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,RAL_µg/l Al,,46.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,RAL_µg/l Al,,47.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,TEMP_°C,,15.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,TEMP_°C,,15.0,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,TOC_mg/l C,,4.9,new
+020-44497,2026-06-01,Eurofins,0.0,0.0,TOC_mg/l C,,5.1,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,CA_mg/l,,35.0,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,CA_mg/l,,4.2,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,ILAL_µg/l Al,,5.0,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,ILAL_µg/l Al,,14.0,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,KOND_mS/m,,5.45,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,KOND_mS/m,,2.77,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,LAL_µg/l Al,,6.0,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,LAL_µg/l Al,,11.0,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.5,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.7,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,RAL_µg/l Al,,11.0,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,RAL_µg/l Al,,25.0,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,TOC_mg/l C,,1.9,new
+022-32018,2026-04-27,Eurofins,0.0,0.0,TOC_mg/l C,,4.9,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,CA_mg/l,,2.4,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,CA_mg/l,,3.5,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,ILAL_µg/l Al,,34.0,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,ILAL_µg/l Al,,15.0,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,KOND_mS/m,,6.15,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,KOND_mS/m,,4.99,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,LAL_µg/l Al,,30.0,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,LAL_µg/l Al,,9.0,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.7,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.4,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,RAL_µg/l Al,,64.0,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,RAL_µg/l Al,,24.0,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,TOC_mg/l C,,4.7,new
+022-32019,2026-04-27,Eurofins,0.0,0.0,TOC_mg/l C,,3.7,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,CA_mg/l,,4.3,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,CA_mg/l,,4.7,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,ILAL_µg/l Al,,15.0,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,ILAL_µg/l Al,,14.0,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,KOND_mS/m,,6.27,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,KOND_mS/m,,5.15,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,LAL_µg/l Al,,9.0,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,LAL_µg/l Al,,10.0,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.2,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.6,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,RAL_µg/l Al,,24.0,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,RAL_µg/l Al,,24.0,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,TOC_mg/l C,,3.6,new
+022-32020,2026-04-27,Eurofins,0.0,0.0,TOC_mg/l C,,3.4,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,CA_mg/l,,2.6,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,CA_mg/l,,3.2,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,ILAL_µg/l Al,,40.0,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,ILAL_µg/l Al,,18.0,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,KOND_mS/m,,5.62,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,KOND_mS/m,,7.7,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,LAL_µg/l Al,,32.0,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,LAL_µg/l Al,,12.0,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,PH_<ubenevnt>,,7.6,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.6,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,RAL_µg/l Al,,72.0,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,RAL_µg/l Al,,30.0,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,TOC_mg/l C,,5.5,new
+022-58904,2026-04-27,Eurofins,0.0,0.0,TOC_mg/l C,,3.3,new
+063-58802,2026-04-07,Eurofins,0.0,0.0,CA_mg/l,,0.87,new
+063-58802,2026-04-07,Eurofins,0.0,0.0,CA_mg/l,,0.85,new
+063-58802,2026-04-07,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.3,new
+063-58802,2026-04-07,Eurofins,0.0,0.0,PH_<ubenevnt>,,5.8,new
+063-58805,2026-04-07,Eurofins,0.0,0.0,CA_mg/l,,0.99,new
+063-58805,2026-04-07,Eurofins,0.0,0.0,CA_mg/l,,1.0,new
+063-58805,2026-04-07,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.5,new
+063-58805,2026-04-07,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.2,new
+063-58807,2026-04-07,Eurofins,0.0,0.0,CA_mg/l,,0.72,new
+063-58807,2026-04-07,Eurofins,0.0,0.0,CA_mg/l,,0.72,new
+063-58807,2026-04-07,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.1,new
+063-58807,2026-04-07,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.0,new
+063-58808,2026-04-07,Eurofins,0.0,0.0,CA_mg/l,,0.35,new
+063-58808,2026-04-07,Eurofins,0.0,0.0,CA_mg/l,,0.36,new
+063-58808,2026-04-07,Eurofins,0.0,0.0,PH_<ubenevnt>,,5.5,new
+063-58808,2026-04-07,Eurofins,0.0,0.0,PH_<ubenevnt>,,6.1,new
